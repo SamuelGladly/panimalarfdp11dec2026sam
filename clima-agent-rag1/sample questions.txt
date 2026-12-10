@@ -1,0 +1,52 @@
+====================================================================
+CLIMAAGENT-RAG — DEMO QUESTION BANK (COPY & PASTE)
+====================================================================
+
+we are running the code in gpu (cuda cores) for faster output, maximum time time is 6 s 
+
+once model loads it will take up memory
+
+1. IDENTITY & SYSTEM CAPABILITY QUESTIONS (No Tool Needed)
+--------------------------------------------------------------------
+Who are you and what can you do?
+Are you an Agentic AI system, and how do you work?
+What datasets and climate documents are indexed in your knowledge base?
+
+
+2. REAL-TIME SYSTEM CLOCK QUESTIONS (Tests get_current_time / get_current_date)
+--------------------------------------------------------------------
+What is the time now?
+What is today's date?
+What day of the week is it today?
+
+
+3. LIVE WEATHER FORECAST QUESTIONS (Tests get_climate_forecast API)
+--------------------------------------------------------------------
+What is the 7-day temperature, rainfall, and wind forecast for Chennai (13.08, 80.27)?
+Check the upcoming 7-day weather forecast for Mumbai (19.07, 72.87).
+Get the 7-day rainfall and wind forecast for Nagapattinam (10.76, 79.84).
+
+
+4. VISUAL PDF PAGE & MAP PREVIEW QUESTIONS (Tests RAG + PyMuPDF Page Snapshots)
+   *Click "View Referenced PDF Pages" below each answer during the demo*
+--------------------------------------------------------------------
+What is the spatial distribution of Doppler Weather Radars across India, including recent installations in Mangaluru and Jorhat?
+Show the observed tracks and landfall details of the cyclonic storms over the Bay of Bengal and Arabian Sea during 2025.
+How did India's all-India seasonal rainfall and sub-divisional rainfall distribution perform during the 2025 Southwest Monsoon?
+What is the institutional framework and Incident Response System (IRS) structure for urban flood management at the state and ULB level?
+Which of Tamil Nadu's 13 coastal districts and fishing communities are most vulnerable to sea-level rise and storm surges?
+
+
+5. STANDARD DISASTER PREPAREDNESS & CLIMATE GUIDELINE QUESTIONS (Tests ChromaDB RAG)
+--------------------------------------------------------------------
+What early warning systems and standard operating procedures are recommended for urban flooding in Chennai?
+What structural and non-structural safety measures are required to keep hospitals functional during floods and cyclones?
+What sectoral adaptation targets are outlined for Tamil Nadu's agriculture, water resources, and renewable energy sectors?
+What preparedness steps should citizens and local authorities take before, during, and after a severe cyclone landfall?
+
+
+6. MULTI-TOOL AGENTIC CHAINING QUESTIONS (Combines Live Forecast + PDF Guidelines)
+   *Best finale prompt to showcase autonomous multi-tool reasoning*
+--------------------------------------------------------------------
+Check the 7-day forecast for Chennai (13.08, 80.27) and compare the rainfall risk against NDMA's urban flooding preparedness protocols.
+Check today's date, fetch the 7-day weather forecast for Cuddalore (11.75, 79.75), and summarize key cyclone preparedness measures from the guidelines.
