@@ -14,3 +14,12 @@ cd C:\Projects\clima-agent-rag
 
 .\venv\Scripts\Activate.ps1 
 
+
+to remove the ingest use the code ,,,
+
+cd C:\Projects\clima-agent-rag
+Remove-Item -Recurse -Force chroma_db -ErrorAction SilentlyContinue
+Remove-Item -Force data\*.pdf -ErrorAction SilentlyContinue
+
+then add new pdf, and then use python ingest.py
+
