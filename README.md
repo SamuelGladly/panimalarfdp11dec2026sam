@@ -6,6 +6,8 @@ https://www.linkedin.com/in/samuel-solomon-116884244/
 
 also I runned all these python codes on windows powershell , python version 3.11.9
 
+NOTE : RUN ALL PROGRAMS USING NVIDIA GPU ! orelse install the libraries for cpu processing and then continue
+
 use venv , so that u can run program without disturbing the global python libraries
 
 eg,,,
