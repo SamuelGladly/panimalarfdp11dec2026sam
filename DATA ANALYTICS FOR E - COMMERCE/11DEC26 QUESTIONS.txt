@@ -1,0 +1,57 @@
+business intelligence -
+
+
+DATA ANALYTICS FOR E - COMMERCE 
+
+sales data or marketing data or hr data or operations data or financial data
+
+
+product category 
+
+product id 
+
+price of the product
+
+quantity of the product
+
+Selection product filter product
+
+place product cart added payment 
+
+
+
+
+sales data la - statistical data analysis for the product / e - commerce
+
+1. mean, median , mode (measures of central tendency)
+
+2. measures of dispersion (variance standard deviation)
+
+3. correlation analysis
+
+4. regression analysis 
+
+
+
+price quantity features  
+
+
+data set , features , column
+
+horizontal all sample 
+
+
+prompting 
+
+
+create the synthetic dataset of e commerce sales and measures 1. mean, median , mode (measures of central tendency)
+
+2. measures of dispersion (variance standard deviation)
+
+3. correlation analysis
+
+4. regression analysis 
+
+
+
+
