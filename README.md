@@ -23,3 +23,14 @@ Remove-Item -Force data\*.pdf -ErrorAction SilentlyContinue
 
 then add new pdf, and then use python ingest.py
 
+
+to install all the libraries ...
+
+pip install -r requirements.txt
+
+# List all installed packages and versions in a clean table
+pip list
+
+# Export all installed packages into a requirements.txt file
+pip freeze > requirements.txt
+
